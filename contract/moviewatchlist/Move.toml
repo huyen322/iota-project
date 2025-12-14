@@ -1,0 +1,9 @@
+[package]
+name = "moviewatchlist"
+version = "1.0.0"
+edition = "2024.beta"
+
+[dependencies]
+
+[addresses]
+moviewatchlist = "0x0"
